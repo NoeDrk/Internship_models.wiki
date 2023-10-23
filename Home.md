@@ -42,7 +42,17 @@ Until now we've had to assumed that the more complexe model/task will lead to a 
 
 We thus decided to test the different strategies directly on functions, using gradient descent to find the global minimum given a random start point.
 
-<img width="942" alt="image" src="https://github.com/NoeDrk/Internship_models/assets/130477810/269cc864-856b-4a54-a456-f928f34201f3">
+Simple noise function
+
+<img width="467" alt="image" src="https://github.com/NoeDrk/Internship_models/assets/130477810/d34cdfe9-67e2-4833-aadb-39a994a27e7b">
+
+We found that when optimizing the simple quadratic noise function, the Max(Loss) strategy was the fastest, while the Average(Loss) ended up only minimizing half the function, ignoring the upper part.
+
+<img width="618" alt="image" src="https://github.com/NoeDrk/Internship_models/assets/130477810/fb4de00c-42f0-4cb0-b6c9-55b3a328078b">
+
+Complexe noise function
+
+<img width="462" alt="image" src="https://github.com/NoeDrk/Internship_models/assets/130477810/5c527c8b-e7ac-47c1-aff5-17d1d563a17b">
 
 We found that when optimizing the complexe noise function, the Average(Loss) strategy minimized what could be minimized the fastest, while the Max(Loss) got stuck trying to minimize the noisy part of the function.
 
@@ -52,6 +62,3 @@ We found that when optimizing the complexe noise function, the Average(Loss) str
 
 # Current questions
 
-
-
-How do we do this ? But most importantly how do we do that ?
